@@ -2,7 +2,7 @@ Welcome to the Wilson-disease wiki!
 
 ## Структура проекта
 1. Описание предметной области, задачи, целей: [README.md](https://github.com/AlexanderArtemyev/Wilson-disease/blob/master/README.md)
-2. Первичная обработка и очистка данных: [preprocess_data.R](https://github.com/AlexanderArtemyev/Wilson-disease/blob/master/preprocess_data.R) (кодировка cp1251, исполнялся в RStudio / Windows); [preprocess_data.utf8.R](https://github.com/AlexanderArtemyev/Wilson-disease/blob/master/preprocess_data.utf8.R) (кодировка UTF-8 для отображения)
+2. Первичная обработка и очистка данных: [preprocess_data.R](https://github.com/AlexanderArtemyev/Wilson-disease/blob/master/preprocess_data.R) (кодировка cp1251, исполнялся в RStudio / Windows); [preprocess_data.utf8.R](https://github.com/AlexanderArtemyev/Wilson-disease/blob/master/preprocess_data.utf8.R) (кодировка UTF-8).
 3. Форматирование данных. Создание производных признаков: [preprocess_data.ipynb](https://github.com/AlexanderArtemyev/Wilson-disease/blob/master/preprocess_data.ipynb)
 4. Первичное изучение данных: [explore_data.ipynb](https://github.com/AlexanderArtemyev/Wilson-disease/blob/master/explore_data.ipynb)
 5. Оценка риска осложнений: линейная логистическая регрессия, ROC AUC. [Predict_LogisticRegression.ipynb](https://github.com/AlexanderArtemyev/Wilson-disease/blob/master/Predict_LogisticRegression.ipynb). Кластеризация. Выводы в конце.
