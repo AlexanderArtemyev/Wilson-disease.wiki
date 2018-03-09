@@ -13,6 +13,8 @@ Welcome to the Wilson-disease wiki!
 1. Self-Organising maps - СОММ Карты
 
 ### Ближайшее
+1. KFold --> RepeatedKFold.
+1. ElasticNet penalty: `sklearn.linear_model.SGDClassifier(loss='log', penalty='elasticnet', alpha=0.0001, l1_ratio=0.15)` https://github.com/scikit-learn/scikit-learn/issues/2968
 1. Сделать рассчёты в соответствии с логикой презентации данных.
 1. Обсудить формат и структуру данных, содержание признаков. 
 1. Рефакторинг:
